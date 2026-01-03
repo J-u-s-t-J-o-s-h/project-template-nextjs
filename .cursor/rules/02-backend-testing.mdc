@@ -1,0 +1,6 @@
+---
+alwaysApply: true
+---
+Any backend integration must be tested locally first.
+Use emulators, mocks, or placeholders.
+Never assume production connectivity.

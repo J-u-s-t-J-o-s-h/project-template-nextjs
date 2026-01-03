@@ -1,0 +1,5 @@
+---
+alwaysApply: true
+---
+Do NOT push to GitHub unless the local build passes with no errors.
+GitHub is forbidden as a testing environment.

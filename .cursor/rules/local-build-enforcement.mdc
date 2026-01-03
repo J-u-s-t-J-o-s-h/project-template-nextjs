@@ -1,0 +1,4 @@
+---
+alwaysApply: true
+---
+Local build success is mandatory before any integration or deployment.

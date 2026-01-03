@@ -1,0 +1,5 @@
+---
+alwaysApply: true
+---
+Always verify environment, then install, then build, then test, then commit.
+Never skip steps.
